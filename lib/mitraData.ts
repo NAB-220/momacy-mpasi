@@ -1,0 +1,22 @@
+export const mitraData = [
+  "Palu",
+  "Pasuruan",
+  "Pati",
+  "Prabumulih",
+  "Bandung",
+  "Cirebon",
+  "Palembang",
+  "Bojonegoro",
+  "Bogor",
+  "Karawang",
+  "Klaten",
+  "Semarang",
+  "Malang",
+  "Indragiri Hilir",
+  "Pemalang",
+  "Madiun",
+  "DIY Sleman",
+  "Pekanbaru",
+  "Surabaya",
+  "Jambi"
+];
