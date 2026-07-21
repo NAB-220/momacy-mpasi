@@ -123,16 +123,16 @@ export default function Home() {
               animate={{ scale: 1, opacity: 1, y: 0 }}
               exit={{ scale: 0.95, opacity: 0, y: 20 }}
               onClick={(e) => e.stopPropagation()}
-              className="bg-white rounded-[2rem] p-8 max-w-lg w-full shadow-2xl relative max-h-[90vh] flex flex-col"
+              className="bg-white rounded-[2rem] p-6 md:p-8 max-w-lg w-full shadow-2xl relative max-h-[90vh] flex flex-col"
             >
               <button 
                 onClick={() => setSelectedMenu(null)}
-                className="absolute top-6 right-6 p-2 bg-slate-100 text-slate-500 rounded-full hover:bg-slate-200 transition-colors"
+                className="absolute top-4 md:top-6 right-4 md:right-6 p-2 bg-slate-100 text-slate-500 rounded-full hover:bg-slate-200 transition-colors"
               >
                 <CloseIcon className="w-5 h-5" />
               </button>
               
-              <h3 className="font-baloo text-3xl font-bold text-slate-800 mb-2">Menu {selectedMenu}</h3>
+              <h3 className="font-baloo text-2xl md:text-3xl font-bold text-slate-800 mb-2">Menu {selectedMenu}</h3>
               <p className="font-outfit text-slate-500 mb-6">Pilihan menu terbaik untuk si kecil.</p>
               
               <div className="space-y-4 overflow-y-auto pr-2">
@@ -162,8 +162,8 @@ export default function Home() {
 
         {/* Bento Cards */}
         <section id="menu" className="py-24 px-6 md:px-12 max-w-7xl mx-auto">
-          <div className="mb-16">
-            <h2 className="font-baloo text-5xl md:text-6xl font-bold text-slate-800">Pilihan Menu MPASI</h2>
+          <div className="mb-12 md:mb-16">
+            <h2 className="font-baloo text-4xl md:text-6xl font-bold text-slate-800">Pilihan Menu MPASI</h2>
             <p className="font-outfit text-xl text-slate-600 mt-4 max-w-2xl">Diformulasikan khusus untuk setiap tahapan usia tumbuh kembang si kecil.</p>
           </div>
 
@@ -208,7 +208,7 @@ export default function Home() {
             </motion.div>
           </div>
 
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {['100% Bahan Segar', 'Tanpa Pengawet', 'Flash-Frozen', 'Tinggal Hangatkan'].map((point, i) => (
               <div key={i} className="flex items-center gap-3 bg-white/50 px-4 py-3 rounded-xl backdrop-blur-sm border border-slate-100">
                 <CheckCircle2 className="w-5 h-5 text-brand-teal" />
@@ -220,22 +220,22 @@ export default function Home() {
 
         {/* Stats Section */}
         <section className="py-24 border-y border-slate-200/50">
-          <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+          <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center">
             <div>
-              <p className="font-baloo text-5xl md:text-7xl font-bold text-brand-coral mb-2"><CountUp to={5} />.0</p>
-              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase">Rating Google</p>
+              <p className="font-baloo text-4xl sm:text-5xl md:text-7xl font-bold text-brand-coral mb-2"><CountUp to={5} />.0</p>
+              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase text-sm md:text-base">Rating Google</p>
             </div>
             <div>
-              <p className="font-baloo text-5xl md:text-7xl font-bold text-brand-teal mb-2"><CountUp to={100} suffix="%" /></p>
-              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase">Bahan Lokal Segar</p>
+              <p className="font-baloo text-4xl sm:text-5xl md:text-7xl font-bold text-brand-teal mb-2"><CountUp to={100} suffix="%" /></p>
+              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase text-sm md:text-base">Bahan Lokal Segar</p>
             </div>
             <div>
-              <p className="font-baloo text-5xl md:text-7xl font-bold text-brand-blue mb-2"><CountUp to={0} suffix="%" /></p>
-              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase">Pengawet</p>
+              <p className="font-baloo text-4xl sm:text-5xl md:text-7xl font-bold text-brand-blue mb-2"><CountUp to={0} suffix="%" /></p>
+              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase text-sm md:text-base">Pengawet</p>
             </div>
             <div>
-              <p className="font-baloo text-5xl md:text-7xl font-bold text-slate-800 mb-2"><CountUp to={8} suffix="+" /></p>
-              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase">Ulasan Bahagia</p>
+              <p className="font-baloo text-4xl sm:text-5xl md:text-7xl font-bold text-slate-800 mb-2"><CountUp to={8} suffix="+" /></p>
+              <p className="font-outfit text-slate-600 font-medium tracking-wide uppercase text-sm md:text-base">Ulasan Bahagia</p>
             </div>
           </div>
         </section>
@@ -243,7 +243,7 @@ export default function Home() {
         {/* Mitra Section */}
         <section className="py-24">
           <div className="max-w-7xl mx-auto px-6 text-center">
-            <h2 className="font-baloo text-4xl md:text-5xl font-bold text-slate-800 mb-4">Jaringan Mitra Kami</h2>
+            <h2 className="font-baloo text-3xl md:text-5xl font-bold text-slate-800 mb-4">Jaringan Mitra Kami</h2>
             <p className="font-outfit text-xl text-slate-600 mb-12 max-w-2xl mx-auto">Momacy MPASI kini hadir lebih dekat dengan Anda melalui reseller kami di berbagai kota.</p>
             
             <div className="flex flex-wrap justify-center gap-3 mb-12">
@@ -264,7 +264,7 @@ export default function Home() {
         {/* Testimonial Section */}
         <section id="testimoni" className="py-12">
           <div className="text-center relative z-20 px-6">
-            <h2 className="font-baloo text-4xl md:text-5xl font-bold text-slate-800 mb-2">Apa Kata Mereka</h2>
+            <h2 className="font-baloo text-3xl md:text-5xl font-bold text-slate-800 mb-2">Apa Kata Mereka</h2>
             <p className="font-outfit text-xl text-slate-600 max-w-2xl mx-auto">Ulasan jujur dari para ibu hebat.</p>
           </div>
           <TestimonialSlider />
@@ -282,17 +282,17 @@ export default function Home() {
             className="absolute -top-1/2 -right-1/4 w-[1000px] h-[1000px] bg-gradient-to-br from-brand-coral/10 to-transparent rounded-full blur-3xl pointer-events-none"
           />
           <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
-            <h2 className="font-baloo text-5xl md:text-7xl font-bold text-slate-800 mb-8 leading-tight">
+            <h2 className="font-baloo text-4xl md:text-7xl font-bold text-slate-800 mb-8 leading-tight">
               Siap memberikan yang <span className="text-brand-coral">terbaik</span> untuk si kecil?
             </h2>
             <p className="font-outfit text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
               Pesan sekarang dan nikmati kepraktisan menyajikan MPASI bergizi tanpa repot. Langsung dari dapur kami ke meja makan Anda.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <a href="https://wa.me/6288216646445" target="_blank" rel="noreferrer" className="w-full sm:w-auto px-10 py-5 bg-brand-coral text-white font-baloo text-xl font-bold rounded-full hover:bg-brand-coral/90 transition-transform transform hover:-translate-y-1 shadow-xl hover:shadow-brand-coral/40">
+              <a href="https://wa.me/6288216646445" target="_blank" rel="noreferrer" className="w-full sm:w-auto px-8 md:px-10 py-4 md:py-5 bg-brand-coral text-white font-baloo text-xl font-bold rounded-full hover:bg-brand-coral/90 transition-transform transform hover:-translate-y-1 shadow-xl hover:shadow-brand-coral/40">
                 Chat via WhatsApp
               </a>
-              <a href="https://instagram.com/momacympasi" target="_blank" rel="noreferrer" className="w-full sm:w-auto px-10 py-5 bg-white text-slate-800 font-baloo text-xl font-bold rounded-full hover:bg-slate-50 transition-transform transform hover:-translate-y-1 shadow-md border border-slate-100">
+              <a href="https://instagram.com/momacympasi" target="_blank" rel="noreferrer" className="w-full sm:w-auto px-8 md:px-10 py-4 md:py-5 bg-white text-slate-800 font-baloo text-xl font-bold rounded-full hover:bg-slate-50 transition-transform transform hover:-translate-y-1 shadow-md border border-slate-100">
                 Kunjungi Instagram
               </a>
             </div>

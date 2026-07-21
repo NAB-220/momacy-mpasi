@@ -135,19 +135,19 @@ export default function SequenceScroll() {
           {/* 0% Scroll */}
           <motion.div 
             style={{ opacity: opacity0, y: y0 }}
-            className="absolute flex flex-col items-center text-center max-w-2xl"
+            className="absolute flex flex-col items-center text-center max-w-2xl w-[90%] md:w-auto"
           >
-            <p className="text-xl md:text-2xl font-medium text-slate-700 max-w-lg bg-white/40 backdrop-blur-sm px-6 py-3 rounded-full shadow-sm">
-              MPASI bergizi lengkap, siap saji — tanpa ribet masak dari nol.
+            <p className="text-xl md:text-2xl font-medium text-slate-700 max-w-lg bg-white/40 backdrop-blur-sm px-4 md:px-6 py-3 rounded-full shadow-sm">
+              Solusi MPASI sehat dan praktis. Si kecil lahap, Bunda tenang!.
             </p>
           </motion.div>
 
           {/* 30% Scroll */}
           <motion.div 
             style={{ opacity: opacity30, x: x30 }}
-            className="absolute left-[10%] md:left-[15%] max-w-md text-left"
+            className="absolute left-[5%] md:left-[15%] max-w-[90%] md:max-w-md text-left"
           >
-            <h2 className="font-baloo text-5xl md:text-6xl font-bold text-slate-800 leading-tight mb-4 drop-shadow-lg">
+            <h2 className="font-baloo text-4xl md:text-6xl font-bold text-slate-800 leading-tight mb-4 drop-shadow-lg">
               Setiap suap,<br/>dibuat dari <span className="text-brand-teal">bahan segar</span> pilihan.
             </h2>
           </motion.div>
@@ -155,9 +155,9 @@ export default function SequenceScroll() {
           {/* 60% Scroll */}
           <motion.div 
             style={{ opacity: opacity60, x: x60 }}
-            className="absolute right-[10%] md:right-[15%] max-w-md text-right"
+            className="absolute right-[5%] md:right-[15%] max-w-[90%] md:max-w-md text-right"
           >
-            <h2 className="font-baloo text-5xl md:text-6xl font-bold text-slate-800 leading-tight mb-4 drop-shadow-lg">
+            <h2 className="font-baloo text-4xl md:text-6xl font-bold text-slate-800 leading-tight mb-4 drop-shadow-lg">
               Tanpa pengawet.<br/>Tanpa micin.<br/><span className="text-brand-blue">Cuma nutrisi terbaik</span> buat si kecil.
             </h2>
           </motion.div>
@@ -165,19 +165,19 @@ export default function SequenceScroll() {
           {/* 90% Scroll */}
           <motion.div 
             style={{ opacity: opacity90, y: y90 }}
-            className="absolute flex flex-col items-center text-center max-w-3xl pointer-events-auto"
+            className="absolute flex flex-col items-center text-center max-w-3xl pointer-events-auto w-[90%] md:w-auto"
           >
-            <h2 className="font-baloo text-4xl md:text-6xl font-bold text-slate-800 mb-8 drop-shadow-lg">
+            <h2 className="font-baloo text-3xl sm:text-4xl md:text-6xl font-bold text-slate-800 mb-8 drop-shadow-lg">
               Yuk siapkan MPASI terbaik untuk tumbuh kembang si kecil.
             </h2>
             <a 
               href="https://wa.me/6288216646445" 
               target="_blank"
               rel="noreferrer"
-              className="group relative inline-flex items-center justify-center px-10 py-5 font-bold text-white transition-transform duration-300 transform hover:scale-105 active:scale-95 bg-brand-coral rounded-full shadow-xl hover:shadow-brand-coral/50"
+              className="group relative inline-flex items-center justify-center px-6 md:px-10 py-4 md:py-5 font-bold text-white transition-transform duration-300 transform hover:scale-105 active:scale-95 bg-brand-coral rounded-full shadow-xl hover:shadow-brand-coral/50 w-full sm:w-auto"
             >
               <span className="absolute inset-0 rounded-full bg-brand-coral opacity-0 group-hover:opacity-20 animate-ping"></span>
-              <span className="relative text-xl font-baloo tracking-wide">Pesan via WhatsApp</span>
+              <span className="relative text-lg md:text-xl font-baloo tracking-wide">Pesan via WhatsApp</span>
             </a>
           </motion.div>
 
