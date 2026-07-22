@@ -298,16 +298,16 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap justify-center gap-4 mt-8">
-              <a href="https://tr.ee/CXgU1KUy5n" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-orange-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-orange-200 shadow-sm">
+              <a href="https://shopee.co.id/classydujour2021?uls_trackid=566pa1vu01sj&utm_content=3HUXr8BptUwNnQKUbUaCXHZv2ECw&is_from_login=true" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-orange-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-orange-200 shadow-sm">
                 <ShoppingBag className="w-4 h-4" /> Shopee
               </a>
-              <a href="https://tr.ee/-fWTXS5B3q" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 bg-slate-900 text-white rounded-xl font-outfit font-semibold hover:bg-slate-800 transition-colors shadow-sm">
+              <a href="https://www.tiktok.com/@kremesansiaa?_r=1&_t=zs-92tcre69swp" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 bg-slate-900 text-white rounded-xl font-outfit font-semibold hover:bg-slate-800 transition-colors shadow-sm">
                 <ShoppingBag className="w-4 h-4" /> TikTok Shop
               </a>
-              <a href="https://tr.ee/yoVGMuLMHy" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-green-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-green-200 shadow-sm">
+              <a href="https://www.tokopedia.com/momacy" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-green-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-green-200 shadow-sm">
                 <Store className="w-4 h-4" /> Tokopedia
               </a>
-              <a href="https://tr.ee/ZcoPaRmLks" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-yellow-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-yellow-200 shadow-sm">
+              <a href="https://buyer.paxelmarket.co/product/PRDEP7AEURKQL9F2NZ/PRDEP7AEURKQL9F2NZ" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 bg-white/80 text-yellow-600 rounded-xl font-outfit font-semibold hover:bg-white transition-colors border border-yellow-200 shadow-sm">
                 <Store className="w-4 h-4" /> Paxel
               </a>
             </div>
